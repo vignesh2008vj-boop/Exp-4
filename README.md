@@ -1,5 +1,6 @@
 # Exp - 4 HOSPITAL MANAGEMENT SYSTEM
-
+## NAME: Vignesh vj
+## REG NUM : 212225230299
 # AIM:
 To develop the Hospital management System using Star UML tool.
 # SRS (Procedure):
